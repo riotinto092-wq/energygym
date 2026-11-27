@@ -1,1 +1,92 @@
-c
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151818">
+  <title>ENERGY GYM | Meus treinos</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#fichas" aria-label="ENERGY GYM - início">
+        <i aria-hidden="true">E</i>
+        <span>ENERGY</span><span>GYM</span>
+      </a>
+
+      <nav aria-label="Principal">
+        <div class="tabs" role="tablist" aria-label="Áreas da aplicação">
+          <a class="tab active" href="#fichas" data-section="fichas" role="tab" aria-controls="fichas" aria-selected="true">Treinos</a>
+          <a class="tab" href="#historico" data-section="historico" role="tab" aria-controls="historico" aria-selected="false">Histórico</a>
+          <a class="tab" href="#equipe" data-section="equipe" role="tab" aria-controls="equipe" aria-selected="false">Equipe</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <small>ÁREA DO ALUNO</small>
+        <h1>Meu treino<span>.</span></h1>
+        <p>Escolha sua ficha e registre os exercícios de hoje.</p>
+        <a class="action" href="#fichas">Ver minhas fichas</a>
+      </div>
+
+      <div class="weights" aria-hidden="true">
+        <div class="plate back"></div>
+        <div class="plate front">
+          <b>ENERGY GYM</b>
+          <em>20</em>
+          <strong>KG</strong>
+          <div class="hole"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fichas" class="tab-panel" role="tabpanel" aria-labelledby="fichas-title">
+      <small>MUSCULAÇÃO</small>
+      <h2 id="fichas-title">Minhas fichas</h2>
+
+      <!-- O JavaScript cria um botão para cada ficha. -->
+      <div class="cards" id="cards"></div>
+
+      <div id="detail" class="detail" hidden>
+        <small id="code"></small>
+        <h3 id="name"></h3>
+        <p>Marque os exercícios realizados nesta sessão.</p>
+        <div id="list"></div>
+        <button id="finish" class="action">Concluir treino</button>
+      </div>
+    </section>
+
+    <section id="historico" class="tab-panel" role="tabpanel" aria-labelledby="historico-title" hidden>
+      <small>ATIVIDADE</small>
+      <h2 id="historico-title">Histórico de treinos</h2>
+      <div id="history"></div>
+    </section>
+
+    <section id="equipe" class="team tab-panel" role="tabpanel" aria-labelledby="equipe-title" hidden>
+      <small>QUEM FAZ ACONTECER</small>
+      <h2 id="equipe-title">Equipe de desenvolvimento</h2>
+      <p>As pessoas por trás do ENERGY GYM.</p>
+      <figure class="team-photo">
+        <img
+          src="WhatsApp%20Image%202026-11-24%20at%2008.35.04.jpeg"
+          alt="Equipe de desenvolvimento do ENERGY GYM"
+        >
+        <figcaption>Equipe de desenvolvimento do ENERGY GYM</figcaption>
+      </figure>
+    </section>
+
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <div class="wrap">DESENVOLVIMENTO DE SISTEMAS - EQUIPE DOUGLAS, DANIEL, PEDRO, ITALO, VITOR SAMPAIO, FRANCISCO E LARREY</div>
+  </footer>
+</body>
+</html>
